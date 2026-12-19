@@ -1,0 +1,16 @@
+
+services:
+  mongodb:
+    image: mongo:7
+    container_name: cinemind-mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: cinemind_admin
+      MONGO_INITDB_ROOT_PASSWORD: vanshj0765
+    volumes:
+      - cinemind_data:/data/db
+
+volumes:
+  cinemind_data:

@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+pymongo
+python-dotenv
+scikit-learn
+plotly
+requests
+pillow
+textblob
